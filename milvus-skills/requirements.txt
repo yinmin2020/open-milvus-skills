@@ -1,0 +1,12 @@
+# Milvus Collection Builder - 依赖项
+
+# PyMilvus - Milvus Python SDK (支持 2.6.x 版本)
+pymilvus>=2.6.0
+
+# OpenAI SDK (可选，用于 Embedding 功能)
+openai>=1.0.0
+
+# 可选：用于开发测试
+# pytest>=7.0.0
+# black>=22.0.0
+# mypy>=1.0.0
